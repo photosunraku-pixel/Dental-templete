@@ -1,163 +1,52 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Dentist in Rivertown | Maple Grove Dental Studio</title>
-<meta name="claude:search" content="Sample website for a fictional dental clinic, Maple Grove Dental Studio in Rivertown. Visitors read about treatments, doctors, patient reviews and FAQs, and fill in a mock appointment form. Warm brown, editorial look; a clinic landing page template with made-up details.">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light;--ink:#2B2623;--text:#574F4A;--accent:#7C5E4D;--deep:#634A3C;--paper:#FAF9F6;--sand:#F2ECE6;--card:#F4EFEA;--white:#fff;--border:#DFD4CA;--dark:#1E1A18;--soft:#c4bfb6;--h:Cinzel,Georgia,serif;--b:Inter,system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 var(--b)}
-h1,h2,h3{margin:0;font-family:var(--h);font-weight:700;letter-spacing:.02em;line-height:1.15}
-h2{font-size:clamp(1.8rem,4vw,2.6rem)}h3{font-size:1.1rem}p{margin:0}p+p{margin-top:1rem}
-a{color:inherit}
-.wrap{width:min(1100px,calc(100% - 40px));margin-inline:auto}
-.section{padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--border)}
-.header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--border)}
-.hl{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{font:700 1.1rem var(--h);text-decoration:none}
-.brand small{display:block;font:400 .75rem var(--b);color:var(--text)}
-.nav{display:flex;gap:20px;font-size:.92rem;color:var(--text)}.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 20px;border-radius:8px;border:1px solid transparent;background:var(--accent);color:#fff;font:600 .94rem var(--b);text-decoration:none;cursor:pointer}
-.btn:hover{background:var(--deep)}.btn.light{background:var(--paper);color:var(--ink);border-color:var(--border)}.btn.light:hover{background:var(--card)}
-.hero{padding:clamp(48px,8vw,96px) 0}
-.hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
-.eyebrow{color:var(--text);font-weight:500;font-size:.875rem}
-.hero h1{font-size:clamp(2.2rem,5vw,3.5rem);line-height:1;margin:12px 0 0;max-width:12ch}
-.hero h2{font:500 1.25rem/1.35 var(--b);margin-top:18px}
-.hero p.lead{color:var(--text);margin-top:20px;max-width:55ch}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.mark{aspect-ratio:1;max-width:340px;width:100%;justify-self:center;border-radius:50%;background:var(--sand);border:1px solid var(--border);display:grid;place-items:center;color:var(--deep)}
-.trust{background:var(--dark);color:#FAF9F6;padding:32px 0}
-.tg{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.tg div{border-left:1px solid #ffffff30;padding-left:16px}.tg p{color:var(--soft);font-size:.875rem;margin-top:6px}
-.sand{background:var(--sand)}
-.two{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}
-.card{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:28px}
-.card ul{list-style:none;margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--border)}.card li{margin-bottom:12px}.card li span{display:block;color:var(--text);font-size:.875rem}
-.sh{max-width:48rem;margin-bottom:36px}.sh p{color:var(--text);margin-top:10px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.tr{display:flex;flex-direction:column;padding:24px}
-.tr .ph{aspect-ratio:2/1;border-radius:8px;background:var(--sand);margin-bottom:18px;display:grid;place-items:center;font-size:2rem}
-.tr p{color:var(--text);font-size:.95rem;margin:8px 0 14px}.tr a{margin-top:auto;font-weight:700;font-size:.9rem;color:var(--deep)}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.doc{overflow:hidden;padding:0}.doc .pt{aspect-ratio:2/1;background:var(--sand);display:grid;place-items:center;font-size:3rem;position:relative}
-.badge{position:absolute;top:14px;left:14px;background:var(--deep);color:#fff;border-radius:30px;padding:4px 12px;font:700 .78rem var(--b)}
-.doc .cp{padding:24px}.doc h3{font-size:1.6rem}.doc .ov{color:var(--text);font-size:.85rem;margin:6px 0 12px}
-.skills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:14px 0 0;margin:14px 0 0;border-top:1px solid var(--border)}
-.skills li{background:var(--card);border-radius:25px;padding:3px 12px;font-size:.8rem;font-weight:700;color:var(--text);margin:0}
-.rv{background:var(--accent);color:#fff;border-radius:8px;padding:22px;box-shadow:0 8px 14px #35231d24}.rv strong{display:block;margin-top:14px;padding-top:12px;border-top:1px solid #ffffff70}.rv small{opacity:.85}
-.narrow{max-width:720px}
-details{border-bottom:1px solid var(--border)}.vals{border-top:1px solid var(--border);margin-top:20px}
-summary{cursor:pointer;font-weight:700;padding:16px 0}details p{color:var(--text);padding:0 24px 16px 0}
-.book{display:grid;grid-template-columns:5fr 7fr;border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--white)}
-.bi{background:var(--dark);color:#FAF9F6;padding:36px}.bi h2{margin-bottom:16px}.bi a{display:inline-block;margin-top:18px}
-form{padding:36px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px}
-label{display:grid;gap:6px;font-weight:700;font-size:.85rem;color:var(--deep)}
-input,select{font:inherit;font-weight:400;color:var(--ink);min-height:43px;width:100%;background:var(--paper);border:1px solid var(--border);border-radius:8px;padding:9px 12px}
-form .btn{width:100%}.note{font-size:.85rem;color:var(--text);margin-top:8px}.ok{display:none;margin-top:14px;padding:12px;border-radius:8px;background:var(--sand);border:1px solid var(--border)}
-.map{aspect-ratio:16/7;border-radius:12px;border:1px solid var(--border);background:repeating-linear-gradient(45deg,var(--card),var(--card) 14px,var(--sand) 14px,var(--sand) 28px);display:grid;place-items:center;text-align:center;padding:16px}
-.footer{background:var(--dark);color:#FAF9F6;padding:56px 0 24px}
-.fg{display:grid;grid-template-columns:1.2fr .8fr .8fr 1.2fr;gap:24px}.footer h3{margin-bottom:12px}
-.footer p,.footer a{display:block;font-size:.9rem;color:var(--soft);margin-top:4px}.footer a:hover{text-decoration:underline}
-.fb{border-top:1px solid #ffffff36;margin-top:28px;padding-top:14px;font-size:.85rem;color:var(--soft)}
-:where(a,button,summary,input,select):focus-visible{outline:3px solid var(--deep);outline-offset:4px}
-@media(max-width:900px){.grid3{grid-template-columns:repeat(2,1fr)}.tg{grid-template-columns:repeat(2,1fr)}.nav{display:none}}
-@media(max-width:700px){.hero-grid,.two,.book,.grid2,.grid3,.fg,.fields{grid-template-columns:1fr}.mark{max-width:200px}.hl .btn{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seva Multi-Speciality Dental Clinic | Ballari</title>
+<meta name="description" content="Visit Dr. Somsingh R at Seva Multi-Speciality Dental Clinic in Vidya Nagar, Ballari for family dentistry, implants, braces and oral diagnostics.">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header class="header"><div class="wrap hl">
-<a class="brand" href="#home">Maple Grove Dental Studio<small>Trusted Since 2004 • Smiles Made Simple</small></a>
-<nav class="nav" aria-label="Main"><a href="#about">About</a><a href="#treatments">Treatments</a><a href="#doctors">Doctors</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
-<a class="btn" href="#book">Book Appointment</a>
-</div></header>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-3 2C10 21 3 14 2 6Q2 3 4 3Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="tooth" viewBox="0 0 48 48"><path d="M24 8C14 2 3 6 5 18c1 6 4 8 5 15 2 12 7 14 10 2 2-9 6-9 8 0 3 12 8 10 10-2 1-7 4-9 5-15C45 6 34 2 24 8Z" stroke-width="3.6"/><path d="M14 17q10 10 20 0" stroke-width="3.3"/></symbol>
+</defs></svg>
+<div class="notice"><a href="#visit"><svg><use href="#pin"/></svg>Vidya Nagar, Ballari</a><span>Multi-Speciality Dental Clinic</span><a href="tel:+919945690531"><svg><use href="#phone"/></svg>+91 99456 90531</a></div>
+<header class="wrap"><a class="brand" href="#top"><svg><use href="#tooth"/></svg><span>Seva<small>Dental Clinic</small></span></a>
+<nav id="nav"><a href="#services">Services</a><a href="#doctor">Our dentist</a><a href="#gallery">Smile gallery</a><a href="#visit">Location</a><a href="#faq">FAQs</a></nav>
+<button class="btn book">Book a visit</button><button class="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></header>
 <main>
-<section class="hero" id="home"><div class="wrap hero-grid">
-<div><p class="eyebrow">Maple Grove Dental Studio</p>
-<h1>Smiles Made Simple.</h1>
-<h2>Gentle &amp; Modern Dental Care.</h2>
-<p class="lead">For over two decades, <strong>Maple Grove Dental Studio</strong> has offered calm, comfortable, precision-driven dentistry to families in Rivertown. Find us on Lakeview Road.</p>
-<div class="actions"><a class="btn light" href="tel:+15550100123">Call Us Now</a><a class="btn" href="#book">Book Appointment</a><a class="btn light" href="#treatments">Explore Treatments</a></div></div>
-<div class="mark" role="img" aria-label="Sample clinic logo"><svg width="140" height="140" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M7 3c-2.5 0-4 2-4 4.5 0 2 1 3 1.5 5S5 21 7 21c1.6 0 1.5-4 3-4h4c1.500 0 1.400 4 3 4 2 0 1.900-6 2.500-8.500S21 9.500 21 7.500C21 5 19.500 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/></svg></div>
+<section class="hero">
+<img id="scene" src="assets/chair.webp" alt="Dental chair and examination light at Seva Dental Clinic" fetchpriority="high">
+<div class="rings"></div>
+<div class="wrap inner">
+<h1>Dental care for the<br>whole family</h1>
+<p>From routine check-ups to braces and dental implants, visit Dr. Somsingh R at Seva Multi-Speciality Dental Clinic in Ballari.</p>
+<div class="actions"><button class="btn book">Book a visit</button><a class="btn glass" href="#services">Explore services</a></div>
+<div class="slides"><button aria-label="Previous clinic photo">←</button><span aria-live="polite">01 / 03</span><button aria-label="Next clinic photo">→</button></div>
 </div></section>
-<section class="trust"><div class="wrap tg">
-<div><h3>Trusted Since 2004</h3><p>Over 20 years of dedicated family dental care.</p></div>
-<div><h3>Sterilisation</h3><p>Every reusable instrument is cleaned and sterilised between patients.</p></div>
-<div><h3>Digital Dentistry</h3><p>Intraoral cameras, low-dose imaging and digital impressions.</p></div>
-<div><h3>Multi-Speciality Care</h3><p>Children, adults and seniors, all under one roof.</p></div>
+<div class="strip"><div>General dentistry</div><div>Dental implants</div><div>Orthodontics</div><div>Root canal treatment</div><div>Smile design</div></div>
+<section class="wrap block split" id="services"><div><label>Our services</label><h2>What brings <em>you in?</em></h2><img class="wide" src="assets/smile.webp" loading="lazy" alt="Tooth jewellery on a smile"></div>
+<div class="list">
+<details open><summary>General dentistry</summary><p>Book a check-up, scaling and polishing, or an appointment for a filling, root canal treatment or tooth removal.</p></details>
+<details><summary>Braces & clear aligners</summary><p>Discuss metal braces, ceramic braces, lingual braces and Invisalign with the dentist.</p></details>
+<details><summary>Implants, crowns & dentures</summary><p>Explore options for restoring damaged teeth or replacing missing teeth, including implants, bridges and removable dentures.</p><img src="assets/crowns.webp" alt="Ceramic dental bridge" loading="lazy"></details>
+<details><summary>Cosmetic dentistry</summary><p>Ask about tooth whitening, smile design and tooth jewellery.</p></details>
+<details><summary>Oral medicine & diagnostics</summary><p>The clinic offers oral examinations and oral cancer diagnostic services. Call to arrange a consultation.</p></details>
 </div></section>
-<section class="section sand" id="about"><div class="wrap two">
-<article class="card"><p class="eyebrow">Established in 2004</p><h3>Smiles Made Simple</h3><ul>
-<li><strong>20+ Years of Clinical Trust</strong><span>Honest diagnoses and ethical treatment plans across generations.</span></li>
-<li><strong>Comfortable Operatories</strong><span>Quiet instruments and intraoral visuals for easy understanding.</span></li>
-<li><strong>Unhurried Consultations</strong><span>We explain your options so you can decide with confidence.</span></li></ul></article>
-<div><h2>Caring for Rivertown smiles since 2004</h2><p style="margin-top:20px;color:var(--text)">Founded in <strong>2004</strong>, Maple Grove Dental Studio is a trusted clinic for complete oral healthcare, blending clinical experience with modern technology.</p>
-<p style="color:var(--text)">Whether you’re here for a checkup, relief from tooth pain, or a restoration, we aim to make every visit calm and comfortable.</p>
-<div class="actions"><a class="btn" href="#book">Schedule Your Visit</a><a class="btn light" href="#contact">View Clinic Timings</a></div></div>
-</div></section>
-<section class="section" id="treatments"><div class="wrap">
-<div class="sh"><h2>Dental treatments</h2><p>Explore our services and choose a treatment to request a consultation.</p></div>
-<div class="grid3" id="tgrid"></div>
-</div></section>
-<section class="section sand" id="doctors"><div class="wrap">
-<div class="sh"><h2>Meet our doctors</h2><p>A dedicated team of general dentists and visiting specialists.</p></div>
-<div class="grid2">
-<article class="card doc"><div class="pt">🦷<span class="badge">Founder and Chief Doctor</span></div><div class="cp"><h3>Dr. Alex Sample</h3><p class="ov">BDS · 20+ Years Experience</p><p style="color:var(--text)">Founder of Maple Grove Dental Studio, with deep experience in restorative dentistry, crowns and bridges, and full-mouth rehabilitation.</p><ul class="skills"><li>Restorative Care</li><li>Crowns &amp; Bridges</li><li>Esthetic Dentistry</li></ul></div></article>
-<article class="card doc"><div class="pt">😁<span class="badge">Resident Family Dentist</span></div><div class="cp"><h3>Dr. Jamie Example</h3><p class="ov">BDS · Family Dentist</p><p style="color:var(--text)">Empathetic care for every generation, focused on preventive dentistry, gentle pediatric care and routine checkups.</p><ul class="skills"><li>Preventive Dentistry</li><li>Pediatric Care</li><li>Cosmetic Restorations</li></ul></div></article>
-<article class="card doc"><div class="pt">📐<span class="badge">Visiting Orthodontist</span></div><div class="cp"><h3>Dr. Sam Placeholder</h3><p class="ov">MDS · Orthodontist</p><p style="color:var(--text)">Visiting specialist in braces, aligners and smile design.</p><ul class="skills"><li>Braces</li><li>Aligners</li><li>Smile Design</li></ul></div></article>
-<article class="card doc"><div class="pt">🔩<span class="badge">Visiting Implantologist</span></div><div class="cp"><h3>Dr. Riley Demo</h3><p class="ov">MDS · Prosthodontist &amp; Implantologist</p><p style="color:var(--text)">Practising since 2012 in Fictland City.</p><ul class="skills"><li>Implants</li><li>Full-Mouth Implants</li></ul></div></article>
-</div></div></section>
-<section class="section" id="reviews"><div class="wrap">
-<div class="sh"><h2>Trusted by patients</h2><p>Sample reviews written for this demo.</p></div>
-<div class="grid3">
-<figure class="rv" style="margin:0"><span aria-label="5 out of 5 stars" role="img">★★★★★</span><p style="margin-top:10px">Had a root canal here and felt comfortable throughout. The doctor explained every step and the clinic was spotless.</p><strong>Pat Q. Sample<br><small>Sample review</small></strong></figure>
-<figure class="rv" style="margin:0"><span aria-label="5 out of 5 stars" role="img">★★★★★</span><p style="margin-top:10px">Brought my seven-year-old for a checkup. The staff were patient and kind, and he asked to come back.</p><strong>Taylor Demo<br><small>Sample review</small></strong></figure>
-<figure class="rv" style="margin:0"><span aria-label="5 out of 5 stars" role="img">★★★★★</span><p style="margin-top:10px">My new crown looks completely natural. No rush, clear explanations and fair, transparent pricing.</p><strong>Morgan Placeholder<br><small>Sample review</small></strong></figure>
-</div></div></section>
-<section class="section sand" id="book"><div class="wrap book">
-<div class="bi"><h2>Book a dental appointment</h2><p>Choose your preferred treatment and time slot. Our front desk will confirm availability.</p><p>Call the clinic to ask about same-day care for urgent dental pain.</p><a href="tel:+15550100123">Call (555) 010-0123</a></div>
-<form id="appointment"><div class="fields">
-<label>Patient Full Name *<input name="patient" placeholder="e.g., Jordan Doe" required></label>
-<label>Phone Number *<input type="tel" name="phone" placeholder="e.g., (555) 010-0456" required></label>
-<label>Preferred Doctor<select name="doctor"><option>Dr. Alex Sample</option><option>Dr. Jamie Example</option></select></label>
-<label>Select Treatment *<select name="treatment" id="tsel" required></select></label>
-<label>Preferred Date *<input type="date" name="date" required></label>
-<label>Preferred Time Slot *<select name="time"><option>Morning (9:00 AM – 12:30 PM)</option><option>Evening (4:30 PM – 8:00 PM)</option></select></label>
-</div><button class="btn" type="submit">Request Appointment</button><p class="note">Demo only: nothing is sent anywhere.</p><div class="ok" id="ok" role="status"></div></form>
-</div></section>
-<section class="section" id="location"><div class="wrap">
-<div class="sh"><h2>Clinic Location</h2></div>
-<div class="map"><div><strong>Map placeholder</strong><p style="color:var(--text)">12 Lakeview Road, Rivertown, Fictland 000000</p></div></div>
-</div></section>
-<section class="section" id="faq"><div class="wrap narrow">
-<h2>Frequently asked questions</h2>
-<div class="vals">
-<details><summary>Where can I get braces or clear aligners in Rivertown?</summary><p>Maple Grove Dental Studio offers orthodontic care with a visiting specialist. At your consultation we assess your bite, explain your options and outline a likely timeline.</p></details>
-<details><summary>Where can I get a dental implant consultation?</summary><p>We offer implant consultations on Lakeview Road. A dentist checks the space, gums and jawbone, then explains whether an implant, bridge or denture suits you.</p></details>
-<details><summary>How much does a root canal cost?</summary><p>Cost depends on the tooth, the complexity of the case and whether you need a filling or crown afterwards. Call us for an examination and a written estimate.</p></details>
-<details><summary>Is teeth whitening safe?</summary><p>It can be, when suitable for your teeth and used as directed. Temporary sensitivity can occur, and whitening does not change the colour of crowns, veneers or fillings.</p></details>
-<details><summary>Is Maple Grove Dental Studio open on Sundays?</summary><p>Yes, by prior appointment. Call (555) 010-0123 before travelling to confirm a dentist is available.</p></details>
-<details><summary>Who is the founder?</summary><p>Dr. Alex Sample founded the clinic in 2004 and has more than 20 years of experience in restorative dentistry.</p></details>
-</div></div></section>
+<section class="tint" id="doctor"><div class="wrap block split middle"><img class="portrait" src="assets/doctor.webp" alt="Dr. Somsingh R" loading="lazy"><div><label>Meet your dentist</label><h2>Dr. Somsingh R</h2><strong>BDS, MDS</strong><p>Dr. Somsingh R sees patients at Seva Multi-Speciality Dental Clinic in Vidya Nagar. His background is in oral medicine and radiology, including his work as an assistant professor at GDC & RI, VIMS, Ballari.</p><button class="btn book">Book a visit</button></div></div></section>
+<section id="gallery" class="wrap block"><label>Smile gallery</label><h2>Before <em>and after</em></h2><div class="cases">
+<button data-case="braces">Orthodontic treatment</button><button data-case="alignment">Smile correction</button><button data-case="repair">Tooth restoration</button></div><p>Choose a case to see the clinical photographs. Individual results vary.</p></section>
+<section class="tint" id="visit"><div class="wrap block split middle"><div><label>Location</label><h2>Visit us in <em>Ballari</em></h2><p>Seva Multi-Speciality Dental Clinic<br>Opposite Navajeevana Ashram, Kolagal Road,<br>Vidya Nagar, Ballari, Karnataka</p><p><a href="tel:+919945690531">+91 99456 90531</a></p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Seva+Multi+Speciality+Dental+Clinic+Kolagal+Road+Ballari" target="_blank" rel="noopener">Get directions</a></div><img class="portrait" src="assets/waiting.webp" loading="lazy" alt="Seating in the clinic waiting room"></div></section>
+<section id="faq" class="wrap block split"><div><label>FAQs</label><h2>Before <em>your visit</em></h2></div><div class="list">
+<details><summary>How do I book an appointment?</summary><p>Call <a href="tel:+919945690531">+91 99456 90531</a> or send a WhatsApp request. The clinic will confirm your date and time.</p></details>
+<details><summary>What should I bring?</summary><p>If you have previous dental X-rays or treatment records, bring them along with your current medication list.</p></details>
+<details><summary>How much will my visit cost?</summary><p>Call the clinic for the current consultation fee. Your dentist can discuss treatment costs after examining your teeth.</p></details></div></section>
 </main>
-<footer class="footer" id="contact"><div class="wrap fg">
-<div><h3>Maple Grove Dental Studio</h3><p><strong>Trusted Since 2004</strong></p><p>Gentle, ethical, multi-speciality dental care for the whole family.</p></div>
-<div><h3>Quick Links</h3><a href="#about">Our Story</a><a href="#treatments">Treatments</a><a href="#doctors">Doctors</a><a href="#faq">FAQ</a><a href="#book">Book Appointment</a></div>
-<div><h3>Clinic Hours</h3><p><strong>Mon–Sat</strong><br>9:00 AM–8:00 PM</p><p><strong>Lunch Break</strong><br>12:30–4:30 PM</p><p><strong>Sunday</strong><br>By prior appointment</p></div>
-<div><h3>Contact</h3><p>12 Lakeview Road, Rivertown, Fictland 000000</p><a href="tel:+15550100123">(555) 010-0123</a><a href="mailto:hello@example.com">hello@example.com</a></div>
-</div><div class="wrap fb">© 2026 Maple Grove Dental Studio · Fictional clinic for demonstration</div></footer>
-<script>
-const T=[["🪥","Preventive Care & Dental Checkups","Routine exams, digital diagnostics, scaling and polishing, and fluoride protection to catch small issues early."],["🦷","Tooth-Colored Fillings & Restorations","Removes decay and restores damaged teeth with natural-looking materials."],["🩺","Root Canal Treatment (RCT)","Cleans and seals an infected tooth with comfort-focused care, saving a natural tooth."],["👑","Dental Crowns & Bridges","Custom caps protect weak teeth, and bridges replace missing ones."],["🔩","Dental Implants","A long-term replacement that anchors an artificial tooth to restore chewing and appearance."],["📐","Clear Aligners & Braces","Removable trays or fixed brackets gently guide teeth into healthier alignment."],["🧒","Pediatric Dentistry","Child-friendly checkups, cavity care and sealants for growing smiles."],["🔧","Wisdom Tooth & Oral Surgery","Careful removal of impacted or damaged teeth with clear recovery guidance."],["✨","Cosmetic Dentistry & Gum Care","Whitening, veneers, bonding and gum treatments for a healthy, bright smile."]];
-const g=document.getElementById('tgrid'),s=document.getElementById('tsel');
-T.slice(0,8).forEach(([i,n,d])=>{const a=document.createElement('article');a.className='card tr';a.innerHTML=`<div class="ph" aria-hidden="true">${i}</div><h3></h3><p></p><a href="#book">Book this treatment</a>`;a.querySelector('h3').textContent=n;a.querySelector('p').textContent=d;a.querySelector('a').onclick=()=>{s.value=n};g.append(a)});
-T.forEach(([,n])=>s.add(new Option(n)));s.add(new Option('Other treatment'));
-const f=document.getElementById('appointment');f.date.min=new Date().toISOString().slice(0,10);
-f.addEventListener('submit',e=>{e.preventDefault();const o=document.getElementById('ok');o.style.display='block';o.textContent=`Thanks ${f.patient.value}! This is a demo, so no request was sent.`});
-</script>
-</body>
-</html>
+<footer><div class="wrap"><b>Seva Multi-Speciality Dental Clinic</b><a href="tel:+919945690531">+91 99456 90531</a><a href="#">Back to top ↑</a></div></footer>
+<dialog id="booking"><button class="close" aria-label="Close">×</button><label>Seva Dental Clinic</label><h2>Book a visit</h2><p>Call or message the clinic with your preferred day and time. Your appointment is confirmed once the clinic replies.</p><a class="btn" href="tel:+919945690531">Call +91 99456 90531</a><a class="btn light" href="https://wa.me/919945690531?text=Hello%20Seva%20Dental%20Clinic%2C%20I%27d%20like%20to%20book%20a%20visit." target="_blank" rel="noopener">Request on WhatsApp</a></dialog>
+<dialog id="photo"><button class="close" aria-label="Close">×</button><h3></h3><img alt=""></dialog>
+<script src="site.js"></script>
+</body></html>
